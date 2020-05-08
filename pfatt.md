@@ -297,4 +297,3 @@ In some circumstances, pfSense may alter your netgraph. This is especially true 
 * https://www.dslreports.com/forum/r32127305-True-Bridge-mode-on-pfSense-with-netgraph
 * https://www.dslreports.com/forum/r32116977-AT-T-Fiber-RG-Bypass-pfSense-IPv6
 * http://www.netbsd.org/gallery/presentations/ast/2012_AsiaBSDCon/Tutorial_NETGRAPH.pdf
-
